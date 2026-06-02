@@ -1,8 +1,5 @@
 # Auth API Project
-
-ລະບົບ Authentication API ທີ່ສ້າງດ້ວຍ Node.js ແລະ Express ສໍາລັບໂຄງການປະจໍາວັນ (Personal Project)
-
-โปรเจ็กต์นี้เป็นระบบยืนยันตัวตนขั้นพื้นฐาน โดยใช้ JWT Token สำหรับการจัดการ Authentication และ Authorization สำหรับแอปพลิเคชัน Backend
+This project is a basic authentication system utilizing JWT tokens for managing authentication and authorization within a backend application.
 
 ## Tech Stack
 
