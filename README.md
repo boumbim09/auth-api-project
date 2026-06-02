@@ -84,7 +84,7 @@ Server  `http://localhost:3000`
 
 | Method | Endpoint | Description | Required Auth |
 |--------|----------|-------------|---------------|
-| POST | /api/auth/register | ສະໝັກສະມາຂິກ | No |
+| POST | /api/auth/register | ສະໝັກສະມາຊິກ | No |
 | POST | /api/auth/login | ເຂົ້າສູ່ລະບົບ | No |
 | GET | /api/auth/profile | ເບິ່ງຂໍ້ມູນຜູ້ໃຊ້ | Yes |
 
