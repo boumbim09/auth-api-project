@@ -284,7 +284,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
 
 ## Security Considerations
 
-### ✅ Implemented Security Features
+### Implemented Security Features
 
 1. **Password Hashing**: All passwords are hashed using bcryptjs before storing in database
    - Salt rounds: 10
@@ -300,7 +300,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
 4. **Environment Variables**: Sensitive data (DB credentials, JWT secret) stored in `.env`
    - Never commit `.env` file to repository
 
-### ⚠️ Security Notes for Production
+###  Security Notes for Production
 
 - Change `JWT_SECRET` to a strong, random value
 - Implement HTTPS/SSL in production
